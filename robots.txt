@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilyaxeuuvarov.github.io/auto-vin-desk-152/sitemap.xml
